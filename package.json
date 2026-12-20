@@ -60,7 +60,7 @@
   },
   "dependencies": {
     "file-box": "1.4.15",
-    "file-type": "16.5.4",
+    "file-type": "21.3.2",
     "mime2ext": "^1.0.1",
     "qrcode": "^1.5.3",
     "qrcode-terminal": "^0.12.0",
